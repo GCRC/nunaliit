@@ -45,6 +45,7 @@ Create a `/opt/couchdb/etc/local.d/90-nunaliit.ini` file for couchdb containing:
 [chttpd]
 bind_address = 0.0.0.0
 max_http_request_size = 4294967296
+enable_rewrites = true
 
 [chttpd_auth]
 require_valid_user = false
